@@ -64,4 +64,4 @@ The Bash script below sets the alias `yay!` to the command `yay --sudoloop --ove
 alias yay!='yay --sudoloop --overwrite=*'
 ```
 
-<!-- CC0 1.0 UNIVERSAL. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
+<!-- CC0. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
