@@ -28,4 +28,4 @@ The Bash script below configures the `VIMINIT` environment variable that stores 
 export VIMINIT="source $MYVIMRC"
 ```
 
-<!-- CC0 1.0 UNIVERSAL. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
+<!-- CC0. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
