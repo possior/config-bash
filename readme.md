@@ -32,7 +32,7 @@ cd "$HOME/.config/bash"; chmod +x installer.sh; ./installer.sh
 ## Bash説明書
 
 | 対象ファイル | 概要 |
-| :---  | :---  |
+| :--- | :--- |
 | [`.bash_profile`](./doc/.bash_profile.md) | Bashの標準設定ファイル。 |
 | [`.bashrc`](./doc/.bashrc.md) | Bashの標準設定ファイル。 |
 | [`bash.sh`](./doc/bash.sh.md) | 各設定ファイルを参照してその設定を読み込む設定。 |
@@ -42,7 +42,7 @@ cd "$HOME/.config/bash"; chmod +x installer.sh; ./installer.sh
 ## 版本一覧
 
 | 版本号 | 統一資源位置指定子 |
-| :---: | :---  |
+| :---: | :--- |
 | `01.03` | [リポジトリ](https://github.com/possior/config-bash/tree/ver.01.03.03/)、[リリース](https://github.com/possior/config-bash/releases/tag/ver.01.03.03/) |
 | `01.02` | [リポジトリ](https://github.com/possior/config-bash/tree/ver.01.02.03/)、[リリース](https://github.com/possior/config-bash/releases/tag/ver.01.02.03/) |
 | `01.01` | [リポジトリ](https://github.com/possior/config-bash/tree/ver.01.01.11/)、[リリース](https://github.com/possior/config-bash/releases/tag/ver.01.01.11/) |
@@ -83,7 +83,7 @@ cd "$HOME/.config/bash"; chmod +x installer.sh; ./installer.sh
 ## Bash Documents
 
 | Target File | Description |
-| :---  | :---  |
+| :--- | :--- |
 | [`.bash_profile`](./doc/.bash_profile.md) | Bash's default configuration file. |
 | [`.bashrc`](./doc/.bashrc.md) | Bash's default configuration file. |
 | [`bash.sh`](./doc/bash.sh.md) | Configuration that references each configuration file and loads its configuration. |
@@ -93,7 +93,7 @@ cd "$HOME/.config/bash"; chmod +x installer.sh; ./installer.sh
 ## Version List
 
 | Version Number | Uniform Resource Locator |
-| :---: | :---  |
+| :---: | :--- |
 | `01.03` | [repository](https://github.com/possior/config-bash/tree/ver.01.03.03/), [release](https://github.com/possior/config-bash/releases/tag/ver.01.03.03/) |
 | `01.02` | [repository](https://github.com/possior/config-bash/tree/ver.01.02.03/), [release](https://github.com/possior/config-bash/releases/tag/ver.01.02.03/) |
 | `01.01` | [repository](https://github.com/possior/config-bash/tree/ver.01.01.11/), [release](https://github.com/possior/config-bash/releases/tag/ver.01.01.11/) |
