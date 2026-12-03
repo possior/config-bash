@@ -64,4 +64,4 @@ The Bash script below configures the string Bash displays during debug.
 PS4="+ "
 ```
 
-<!-- CC0 1.0 UNIVERSAL. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
+<!-- CC0. NO RIGHTS RESERVED. USE AT YOUR OWN RISK, NO WARRANTY. -->
