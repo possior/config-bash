@@ -2,6 +2,7 @@ src="$HOME/.config/bash/src"
 
 [[ -f "$src/variables.sh" ]] && source "$src/variables.sh"
 [[ -f "$src/variables.vim.sh" ]] && source "$src/variables.vim.sh"
+[[ -f "$src/variables.wezterm.sh" ]] && source "$src/variables.wezterm.sh"
 
 export GIT_EDITOR="vim"
 export HISTFILE="$HOME/.config/bash/history.sh"
